@@ -5,6 +5,7 @@
 料理のジャンルごとにディレクトリを分けて、その中にレシピのmarkdownファイルを置く。
 
 * `maindish/` - 主菜
+* `pasta/` - パスタ
 * `ricebawl/` - 丼もの
 * `salad/` - サラダ
 * `sidedish/` - 副菜・小鉢
